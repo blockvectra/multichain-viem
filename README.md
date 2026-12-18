@@ -83,12 +83,22 @@ For pricing details and free credit allowances, see the [Pricing page](https://b
 
 ---
 
-## Running the Example
+## Running the Examples
+
+### 1. Multi-chain discovery & policy check
 
 With `BLOCKVECTRA_API_KEY` exported in the same shell, run:
 
 ```bash
 npm start
+```
+
+### 2. BSC Mainnet chunked `eth_getLogs` + WebSocket `newHeads`
+
+Run `src/bsc-logs-ws.ts` to read `max_logs_block_range` dynamically from `/v1/chains`, safely chunk `eth_getLogs` queries on `bsc_mainnet`, and stream live `newHeads` over WebSocket:
+
+```bash
+npm run bsc:logs-ws
 ```
 
 The program prints the current chain directory, method-policy evaluations and a table of RPC results. For each network with JSON-RPC enabled, it requests the latest block number and chain ID, then reports whether the chain ID matches the directory or an error occurred. The policy table is informational; it does not skip subsequent requests.
@@ -106,6 +116,8 @@ Robinhood Chain data represents on-chain activity data only; not stock prices, a
 ## Related Specifications & Documentation
 
 - [One key, many chains guide](https://docs.blockvectra.com/en/guides/one-key-many-chains/?ref=gh-multichain-viem)
+- [BSC RPC & WebSocket guide](https://docs.blockvectra.com/en/guides/bsc/?ref=gh-multichain-viem)
+- [Address History & Transfers API guide](https://docs.blockvectra.com/en/guides/address-history/?ref=gh-multichain-viem)
 - [JSON-RPC OpenAPI Specification](https://docs.blockvectra.com/openapi/json-rpc.yaml?ref=gh-multichain-viem)
 - [Data API OpenAPI Specification](https://docs.blockvectra.com/openapi/data.yaml?ref=gh-multichain-viem)
 - [Plans & Pricing](https://blockvectra.com/en/pricing/?ref=gh-multichain-viem)

@@ -6,6 +6,7 @@
   "license": "MIT",
   "scripts": {
     "start": "tsx src/index.ts",
+    "bsc:logs-ws": "tsx src/bsc-logs-ws.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
