@@ -1,0 +1,28 @@
+logLevel: warn
+projects:
+  - id: main
+    upstreams:
+      - id: blockvectra-eth
+        endpoint: "https://api.blockvectra.com/v1/eth_mainnet/${BLOCKVECTRA_API_KEY}"
+        evm:
+          chainId: 1
+      - id: blockvectra-base
+        endpoint: "https://api.blockvectra.com/v1/base_mainnet/${BLOCKVECTRA_API_KEY}"
+        evm:
+          chainId: 8453
+      - id: blockvectra-arb
+        endpoint: "https://api.blockvectra.com/v1/arb_mainnet/${BLOCKVECTRA_API_KEY}"
+        evm:
+          chainId: 42161
+      - id: blockvectra-ink
+        endpoint: "https://api.blockvectra.com/v1/ink_mainnet/${BLOCKVECTRA_API_KEY}"
+        evm:
+          chainId: 57073
+      - id: blockvectra-robinhood
+        endpoint: "https://api.blockvectra.com/v1/robinhood_mainnet/${BLOCKVECTRA_API_KEY}"
+        evm:
+          chainId: 4663
+      - id: blockvectra-hyperevm
+        endpoint: "https://api.blockvectra.com/v1/hyperevm_mainnet/${BLOCKVECTRA_API_KEY}"
+        evm:
+          chainId: 999
